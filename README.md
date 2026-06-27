@@ -68,10 +68,6 @@ draw, but the base map tiles render blank.
 
 ## Build & Run
 
-The grader does **not** need to rebuild the app to evaluate it — the source code
-and a screenshot of the running heat map are included with the submission.
-To build it anyway:
-
 **Android** (requires a Google Maps API key, see above):
 
 ```bash
