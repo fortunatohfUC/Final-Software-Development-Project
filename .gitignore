@@ -1,0 +1,16 @@
+# .NET / MAUI build output
+bin/
+obj/
+.vs/
+*.user
+
+# Local SQLite database
+*.db3
+
+# macOS
+.DS_Store
+
+# Local secrets — never commit the real Maps API key
+.env
+maps.key
+*.secrets.props

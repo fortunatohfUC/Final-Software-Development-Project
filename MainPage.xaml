@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:maps="clr-namespace:Microsoft.Maui.Controls.Maps;assembly=Microsoft.Maui.Controls.Maps"
+             x:Class="LocationTracker.MainPage"
+             Title="Location Tracker">
+
+    <Grid RowDefinitions="*,Auto">
+
+        <!-- The map fills the available space. Heat overlays are added in code. -->
+        <maps:Map x:Name="HeatMap"
+                  Grid.Row="0"
+                  IsShowingUser="True"
+                  MapType="Street" />
+
+        <!-- Control bar pinned to the bottom of the screen. -->
+        <Border Grid.Row="1"
+                BackgroundColor="#512BD4"
+                Padding="12">
+            <VerticalStackLayout Spacing="10">
+
+                <Label x:Name="StatusLabel"
+                       Text="Tracking is off."
+                       TextColor="White"
+                       HorizontalOptions="Center"
+                       FontSize="14" />
+
+                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+
+                    <Button x:Name="TrackButton"
+                            Grid.Column="0"
+                            Text="Start"
+                            Clicked="OnTrackButtonClicked" />
+
+                    <Button x:Name="RefreshButton"
+                            Grid.Column="1"
+                            Text="Heat Map"
+                            Clicked="OnRefreshButtonClicked" />
+
+                    <Button x:Name="ClearButton"
+                            Grid.Column="2"
+                            Text="Clear"
+                            BackgroundColor="#B00020"
+                            Clicked="OnClearButtonClicked" />
+                </Grid>
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+</ContentPage>

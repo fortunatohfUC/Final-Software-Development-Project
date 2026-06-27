@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+	<application android:allowBackup="true"
+	             android:icon="@mipmap/appicon"
+	             android:roundIcon="@mipmap/appicon_round"
+	             android:supportsRtl="true">
+		<!-- Google Maps API key is injected at build time from the MapsApiKey
+		     MSBuild property so the real key is never committed to source control.
+		     See README for the build command. -->
+		<meta-data android:name="com.google.android.geo.API_KEY"
+		           android:value="${MapsApiKey}" />
+	</application>
+
+	<!-- Required to read the device GPS for location tracking. -->
+	<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+	<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+	<!-- Allows the user's blue dot to display on the map. -->
+	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+	<uses-permission android:name="android.permission.INTERNET" />
+</manifest>
